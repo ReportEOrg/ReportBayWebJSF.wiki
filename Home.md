@@ -1,6 +1,15 @@
 Welcome to the ReportEUIJSF wiki!
 
-This project is an UI reference implementation utilizing the ReportE's REST API to render the details.
+This project is an UI reference implementation utilizing the ReportE's REST API to render the details. 
 
-The project is using PrimeFaces as the UI framework with JAX-RS 2.0 client API as the core building blocks.
+This project is to demonstrate by using the ReportE REST API features, a 3rd party can develop a standalone web apps with their customized UI layout.
+
+The core building blocks of the project are 
+1) PrimeFaces as the UI framework 
+2) JAX-RS 2.0 client API as REST client.
+3) CDI framework for contextual dependency injection
+
+Required a JEE server as CDI container is needed.
+
+
 
