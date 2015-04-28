@@ -1,8 +1,8 @@
-Welcome to the ReportEUIJSF wiki!
+Welcome to the ReportBay Web JSF wiki!
 
-This project is an UI reference implementation utilizing the ReportE's REST API to render the details. 
+This project is an UI reference implementation utilizing the ReportBay's REST API to render the details. 
 
-This project is to demonstrate by using the ReportE REST API features, a 3rd party can develop a standalone web apps with their customized UI layout.
+This project is to demonstrate by using the ReportBay REST API features, a 3rd party can develop a standalone web apps with their customized UI layout.
 
 The core building blocks of the project are 
 
